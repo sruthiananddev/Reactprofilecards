@@ -1,0 +1,171 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page wrapper */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbeafe, #bae6fd); /* soft gradient background */
+  padding: 16px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 360px;
+  background: linear-gradient(145deg, #ffffff, #f0f9ff); /* light gradient */
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.2); /* deeper shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+/* Avatar */
+/* Profile image as square box */
+.avatar {
+  width: 120px;               
+  height: 150px;              
+  border-radius: 16px;        /* slightly more rounded for style */
+  object-fit: cover;          
+  background-color: #ffffff; 
+ border: 3px solid #f59e0b; /* bright blue border */
+  display: block;
+  margin: 0 auto 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* subtle shadow on image */
+}
+
+/* Name */
+.card h2 {
+  font-size: 24px;            /* slightly bigger */
+  color: #1e293b;             /* dark slate for elegance */
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* Role */
+.role {
+  font-size: 16px;
+  color: #0ea5e9; /* bright cyan-blue */
+  font-weight: 600;
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* About */
+.about {
+  font-size: 15px;
+  color: #475569; /* soft slate gray */
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+/* Contact */
+
+
+
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px; /* space between email and phone */
+  font-size: 15px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+}
+
+/* Icons */
+.icon {
+  color: #1f2937;       /* black/dark color for icons */
+  vertical-align: middle;
+}
+
+/* Email icon bigger */
+.email-icon {
+  font-size: 26px;
+}
+
+/* Phone icon smaller */
+.phone-icon {
+  font-size: 20px;
+}
+
+/* Links */
+.contact a {
+  color: #2563eb;       /* blue color for links */
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;      /* increase phone/email text */
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .contact {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .contact-item {
+    gap: 6px;
+  }
+
+  .email-icon {
+    font-size: 2px;
+  }
+
+  .phone-icon {
+    font-size: 18px;
+  }
+
+  .contact a {
+    font-size: 14px;
+  }
+}
+
+
+
+
+/* Responsive for mobile */
+@media (max-width: 400px) {
+  .card {
+    padding: 20px;
+  }
+
+  .avatar {
+    width: 90px;
+    height: 110px;
+  }
+
+  .card h2 {
+    font-size: 20px;
+  }
+
+  .role {
+    font-size: 14px;
+  }
+
+  .about {
+    font-size: 13px;
+  }
+
+
+  
+}
